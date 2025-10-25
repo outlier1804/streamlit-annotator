@@ -1,0 +1,7 @@
+streamlit
+fastapi
+sqlalchemy
+requests
+scikit-learn
+plotly
+pandas
